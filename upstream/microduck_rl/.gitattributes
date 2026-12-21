@@ -1,0 +1,7 @@
+* text=auto eol=lf
+*.urdf -text
+*.xml -text
+*.stl binary
+*.STL binary
+*.onnx binary
+*.pdf binary

@@ -1,0 +1,12 @@
+.venv/
+__pycache__/
+.pytest_cache/
+*.egg-info/
+logs/
+runs/
+wandb/
+*.pt
+*.onnx
+!policies/*.onnx
+.local-private/
+MUJOCO_LOG.TXT
